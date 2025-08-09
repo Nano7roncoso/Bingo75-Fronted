@@ -1,0 +1,67 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+    background: url("https://plus.unsplash.com/premium_photo-1718169446625-37680c0a3a0a?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+}
+
+h1 {
+    background-color: black; /* Fondo sólido negro */
+    color: white; /* Texto blanco */
+    padding: 10px 20px; /* Un poco de espacio alrededor del texto */
+    border-radius: 5px; /* Bordes ligeramente redondeados */
+    text-align: center; /* Centra el texto */
+    margin-bottom: 20px; /* Espacio para separar del cartón de bingo */
+}
+
+#cartonBingo {
+    display: flex;
+    flex-wrap: wrap;
+    width: 600px;
+    height: 600px;
+    border: 2px solid #333;
+    background-color: #fff;
+}
+
+.cell {
+    flex: 1 0 16.66%; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Raleway", sans-serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #000;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.2s;
+}
+
+.header {
+    background-color: #1c2464;
+    color: white;
+}
+
+.espacio-libre {
+    background-color: lightblue;
+    font-size: 1rem;
+    color: #000;
+}
+
+.marcar {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#crearCarton {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+}
